@@ -1,0 +1,7 @@
+# Compiled binary
+/fast
+/fast-bin
+
+# Test / coverage artifacts
+*.out
+*.test
